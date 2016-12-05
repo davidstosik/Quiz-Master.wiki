@@ -12,3 +12,4 @@ It will then be available at [http://localhost:3000/api/docs](http://localhost:3
 ## Postman
 
 You can use [Postman](https://www.getpostman.com/) to easily test APIs.
+Import the [Postman files](https://github.com/davidstosik/Quiz-Master/tree/master/doc/postman) available in the repository to get sample requests and environments set up.
