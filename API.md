@@ -8,3 +8,7 @@ RAILS_ENV=test bin/rake docs:generate:ordered
 ```
 
 It will then be available at [http://localhost:3000/api/docs](http://localhost:3000/api/docs).
+
+# Postman
+
+You can use [Postman](https://www.getpostman.com/) to easily test APIs.
